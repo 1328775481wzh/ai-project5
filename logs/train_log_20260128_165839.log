@@ -1,0 +1,346 @@
+2026-01-28 16:58:46 - multi_modal_sentiment - INFO - 
+=====================================
+2026-01-28 16:58:46 - multi_modal_sentiment - INFO - 开始多模态融合策略对比实验
+2026-01-28 16:58:46 - multi_modal_sentiment - INFO - =====================================
+2026-01-28 16:58:46 - multi_modal_sentiment - INFO - 实验配置 | 融合策略：['early', 'late', 'clip'] | 编码器：resnet50 | 设备：privateuseone:0
+2026-01-28 16:58:46 - multi_modal_sentiment - INFO - 最优指标：f1 | 模型保存目录：C:\Users\王志鸿\Desktop\project5 - 副本\multi_modal_sentiment\results
+2026-01-28 16:58:46 - multi_modal_sentiment - INFO - =====================================
+
+2026-01-28 16:58:46 - multi_modal_sentiment - INFO - 
+========== 第1/3轮：early融合策略 ==========
+2026-01-28 16:58:46 - multi_modal_sentiment - INFO - 
+【1/2】开始训练early模型...
+2026-01-28 16:58:46 - multi_modal_sentiment - INFO - 训练设备：privateuseone:0
+2026-01-28 16:58:46 - multi_modal_sentiment - INFO - 模型保存目录：C:\Users\王志鸿\Desktop\project5 - 副本\multi_modal_sentiment\results
+2026-01-28 16:58:46 - multi_modal_sentiment - INFO - ℹ️  未找到预计算特征缓存
+2026-01-28 16:58:46 - multi_modal_sentiment - INFO -    建议运行：python data_process/extract_features.py
+2026-01-28 16:58:46 - multi_modal_sentiment - INFO - 开始加载缓存数据（仅包含train.txt指定的guid）...
+2026-01-28 16:58:49 - multi_modal_sentiment - INFO - 缓存数据加载完成 | 训练样本数：3200 | 验证样本数：800
+2026-01-28 16:58:53 - multi_modal_sentiment - INFO - 模型初始化完成 | 融合策略：EarlyFusion | 图像编码器：resnet50
+2026-01-28 16:58:53 - multi_modal_sentiment - INFO - 预训练权重状态：🔓 已解冻（精度优先模式）
+2026-01-28 16:58:53 - multi_modal_sentiment - INFO - ⚠️  精度模式激活：将使用微调进行权重更新，训练时间会增加
+2026-01-28 16:58:53 - multi_modal_sentiment - INFO - 📚 精度模式激活：差分学习率微调
+2026-01-28 16:58:53 - multi_modal_sentiment - INFO -    - 编码器学习率：1e-05 (微调模式)
+2026-01-28 16:58:53 - multi_modal_sentiment - INFO -    - 融合层学习率：0.0002 (训练模式)
+2026-01-28 16:58:53 - multi_modal_sentiment - INFO - 
+===== 开始训练【early】融合策略模型 =====
+2026-01-28 16:58:53 - multi_modal_sentiment - INFO - 融合策略：EarlyFusion | 图像编码器：resnet50
+2026-01-28 16:58:53 - multi_modal_sentiment - INFO - 训练超参数 | 批次大小：32 | 学习率：0.0002 | 训练轮数：20
+2026-01-28 17:02:49 - multi_modal_sentiment - INFO - Epoch 1 训练完成 | 平均损失：0.9552 | 当前学习率：0.000010
+2026-01-28 17:03:45 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.5975 | F1值：0.4470 | 精确率：0.3570 | 召回率：0.5975
+2026-01-28 17:03:45 - multi_modal_sentiment - INFO - 最优模型已保存至：C:\Users\王志鸿\Desktop\project5 - 副本\multi_modal_sentiment\results\early_resnet50_best_model.pth（F1值：0.4470）
+2026-01-28 17:07:53 - multi_modal_sentiment - INFO - Epoch 2 训练完成 | 平均损失：0.9331 | 当前学习率：0.000010
+2026-01-28 17:08:51 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6200 | F1值：0.5103 | 精确率：0.5742 | 召回率：0.6200
+2026-01-28 17:08:51 - multi_modal_sentiment - INFO - 最优模型已保存至：C:\Users\王志鸿\Desktop\project5 - 副本\multi_modal_sentiment\results\early_resnet50_best_model.pth（F1值：0.5103）
+2026-01-28 17:12:36 - multi_modal_sentiment - INFO - Epoch 3 训练完成 | 平均损失：0.9105 | 当前学习率：0.000010
+2026-01-28 17:13:31 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6150 | F1值：0.5041 | 精确率：0.5574 | 召回率：0.6150
+2026-01-28 17:13:31 - multi_modal_sentiment - INFO - 早停计数器：1/10
+2026-01-28 17:17:19 - multi_modal_sentiment - INFO - Epoch 4 训练完成 | 平均损失：0.8939 | 当前学习率：0.000010
+2026-01-28 17:18:14 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6262 | F1值：0.5242 | 精确率：0.5900 | 召回率：0.6262
+2026-01-28 17:18:14 - multi_modal_sentiment - INFO - 最优模型已保存至：C:\Users\王志鸿\Desktop\project5 - 副本\multi_modal_sentiment\results\early_resnet50_best_model.pth（F1值：0.5242）
+2026-01-28 17:21:58 - multi_modal_sentiment - INFO - Epoch 5 训练完成 | 平均损失：0.8819 | 当前学习率：0.000010
+2026-01-28 17:22:54 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6488 | F1值：0.5816 | 精确率：0.5729 | 召回率：0.6488
+2026-01-28 17:22:54 - multi_modal_sentiment - INFO - 最优模型已保存至：C:\Users\王志鸿\Desktop\project5 - 副本\multi_modal_sentiment\results\early_resnet50_best_model.pth（F1值：0.5816）
+2026-01-28 17:26:38 - multi_modal_sentiment - INFO - Epoch 6 训练完成 | 平均损失：0.8763 | 当前学习率：0.000010
+2026-01-28 17:27:34 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6600 | F1值：0.6055 | 精确率：0.5800 | 召回率：0.6600
+2026-01-28 17:27:35 - multi_modal_sentiment - INFO - 最优模型已保存至：C:\Users\王志鸿\Desktop\project5 - 副本\multi_modal_sentiment\results\early_resnet50_best_model.pth（F1值：0.6055）
+2026-01-28 17:31:18 - multi_modal_sentiment - INFO - Epoch 7 训练完成 | 平均损失：0.8665 | 当前学习率：0.000010
+2026-01-28 17:32:13 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6562 | F1值：0.6071 | 精确率：0.5762 | 召回率：0.6562
+2026-01-28 17:32:13 - multi_modal_sentiment - INFO - 最优模型已保存至：C:\Users\王志鸿\Desktop\project5 - 副本\multi_modal_sentiment\results\early_resnet50_best_model.pth（F1值：0.6071）
+2026-01-28 17:36:09 - multi_modal_sentiment - INFO - Epoch 8 训练完成 | 平均损失：0.8605 | 当前学习率：0.000010
+2026-01-28 17:37:07 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6462 | F1值：0.5666 | 精确率：0.5866 | 召回率：0.6462
+2026-01-28 17:37:07 - multi_modal_sentiment - INFO - 早停计数器：1/10
+2026-01-28 17:40:51 - multi_modal_sentiment - INFO - Epoch 9 训练完成 | 平均损失：0.8528 | 当前学习率：0.000010
+2026-01-28 17:41:46 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6475 | F1值：0.5886 | 精确率：0.5713 | 召回率：0.6475
+2026-01-28 17:41:46 - multi_modal_sentiment - INFO - 早停计数器：2/10
+2026-01-28 17:45:30 - multi_modal_sentiment - INFO - Epoch 10 训练完成 | 平均损失：0.8493 | 当前学习率：0.000010
+2026-01-28 17:46:25 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6488 | F1值：0.6006 | 精确率：0.5690 | 召回率：0.6488
+2026-01-28 17:46:25 - multi_modal_sentiment - INFO - 早停计数器：3/10
+2026-01-28 17:50:12 - multi_modal_sentiment - INFO - Epoch 11 训练完成 | 平均损失：0.8440 | 当前学习率：0.000010
+2026-01-28 17:51:07 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6637 | F1值：0.6115 | 精确率：0.5850 | 召回率：0.6637
+2026-01-28 17:51:07 - multi_modal_sentiment - INFO - 最优模型已保存至：C:\Users\王志鸿\Desktop\project5 - 副本\multi_modal_sentiment\results\early_resnet50_best_model.pth（F1值：0.6115）
+2026-01-28 17:55:04 - multi_modal_sentiment - INFO - Epoch 12 训练完成 | 平均损失：0.8411 | 当前学习率：0.000010
+2026-01-28 17:55:59 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6475 | F1值：0.6014 | 精确率：0.5696 | 召回率：0.6475
+2026-01-28 17:55:59 - multi_modal_sentiment - INFO - 早停计数器：1/10
+2026-01-28 17:59:43 - multi_modal_sentiment - INFO - Epoch 13 训练完成 | 平均损失：0.8369 | 当前学习率：0.000010
+2026-01-28 18:00:38 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6562 | F1值：0.6084 | 精确率：0.5781 | 召回率：0.6562
+2026-01-28 18:00:38 - multi_modal_sentiment - INFO - 早停计数器：2/10
+2026-01-28 18:04:24 - multi_modal_sentiment - INFO - Epoch 14 训练完成 | 平均损失：0.8331 | 当前学习率：0.000010
+2026-01-28 18:05:23 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6525 | F1值：0.6051 | 精确率：0.5752 | 召回率：0.6525
+2026-01-28 18:05:23 - multi_modal_sentiment - INFO - 早停计数器：3/10
+2026-01-28 18:09:13 - multi_modal_sentiment - INFO - Epoch 15 训练完成 | 平均损失：0.8309 | 当前学习率：0.000008
+2026-01-28 18:10:08 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6512 | F1值：0.5826 | 精确率：0.5801 | 召回率：0.6512
+2026-01-28 18:10:08 - multi_modal_sentiment - INFO - 早停计数器：4/10
+2026-01-28 18:13:53 - multi_modal_sentiment - INFO - Epoch 16 训练完成 | 平均损失：0.8266 | 当前学习率：0.000008
+2026-01-28 18:14:48 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6550 | F1值：0.6067 | 精确率：0.5762 | 召回率：0.6550
+2026-01-28 18:14:48 - multi_modal_sentiment - INFO - 早停计数器：5/10
+2026-01-28 18:18:32 - multi_modal_sentiment - INFO - Epoch 17 训练完成 | 平均损失：0.8255 | 当前学习率：0.000008
+2026-01-28 18:19:27 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6400 | F1值：0.5864 | 精确率：0.5602 | 召回率：0.6400
+2026-01-28 18:19:27 - multi_modal_sentiment - INFO - 早停计数器：6/10
+2026-01-28 18:23:11 - multi_modal_sentiment - INFO - Epoch 18 训练完成 | 平均损失：0.8221 | 当前学习率：0.000008
+2026-01-28 18:24:06 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6375 | F1值：0.5782 | 精确率：0.5587 | 召回率：0.6375
+2026-01-28 18:24:06 - multi_modal_sentiment - INFO - 早停计数器：7/10
+2026-01-28 18:27:50 - multi_modal_sentiment - INFO - Epoch 19 训练完成 | 平均损失：0.8195 | 当前学习率：0.000008
+2026-01-28 18:28:45 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6637 | F1值：0.6200 | 精确率：0.5866 | 召回率：0.6637
+2026-01-28 18:28:45 - multi_modal_sentiment - INFO - 最优模型已保存至：C:\Users\王志鸿\Desktop\project5 - 副本\multi_modal_sentiment\results\early_resnet50_best_model.pth（F1值：0.6200）
+2026-01-28 18:32:29 - multi_modal_sentiment - INFO - Epoch 20 训练完成 | 平均损失：0.8172 | 当前学习率：0.000008
+2026-01-28 18:33:24 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6288 | F1值：0.5798 | 精确率：0.5502 | 召回率：0.6288
+2026-01-28 18:33:24 - multi_modal_sentiment - INFO - 早停计数器：1/10
+2026-01-28 18:33:24 - multi_modal_sentiment - INFO - 
+===== 【early】模型训练完成 =====
+2026-01-28 18:33:24 - multi_modal_sentiment - INFO - 最终最优验证指标 | 准确率：0.6637 | F1值：0.6200
+2026-01-28 18:33:24 - multi_modal_sentiment - INFO - ✅ early模型训练完成 | 验证集最优f1：0.6200
+2026-01-28 18:33:24 - multi_modal_sentiment - INFO - 📌 模型保存路径：C:\Users\王志鸿\Desktop\project5 - 副本\multi_modal_sentiment\results\early_resnet50_best_model.pth
+2026-01-28 18:33:24 - multi_modal_sentiment - INFO - 
+【2/2】开始early模型测试集推理...
+2026-01-28 18:33:24 - multi_modal_sentiment - INFO - 推理设备：privateuseone:0
+2026-01-28 18:33:25 - multi_modal_sentiment - INFO - ✅ 加载无标签测试集 | 样本数：511
+2026-01-28 18:33:29 - multi_modal_sentiment - INFO - ✅ 成功加载模型权重：C:\Users\王志鸿\Desktop\project5 - 副本\multi_modal_sentiment\results\early_resnet50_best_model.pth
+2026-01-28 18:33:29 - multi_modal_sentiment - INFO - 
+===== 开始提交模式批量预测 =====
+2026-01-28 18:34:07 - multi_modal_sentiment - INFO - ✅ 提交文件格式校验通过
+2026-01-28 18:34:07 - multi_modal_sentiment - INFO - 
+===== 提交文件生成完成 =====
+2026-01-28 18:34:07 - multi_modal_sentiment - INFO - 保存路径：C:\Users\王志鸿\Desktop\project5 - 副本\multi_modal_sentiment\results\submit_early.csv
+2026-01-28 18:34:07 - multi_modal_sentiment - INFO - 预测标签分布：
+positive    511
+Name: count, dtype: int64
+2026-01-28 18:34:07 - multi_modal_sentiment - INFO - ✅ early模型测试完成 | 生成提交文件
+2026-01-28 18:34:07 - multi_modal_sentiment - INFO - 📈 更新最优模型：early（f1：0.6200）
+2026-01-28 18:34:07 - multi_modal_sentiment - INFO - 
+========== 第2/3轮：late融合策略 ==========
+2026-01-28 18:34:07 - multi_modal_sentiment - INFO - 
+【1/2】开始训练late模型...
+2026-01-28 18:34:07 - multi_modal_sentiment - INFO - 训练设备：privateuseone:0
+2026-01-28 18:34:07 - multi_modal_sentiment - INFO - 模型保存目录：C:\Users\王志鸿\Desktop\project5 - 副本\multi_modal_sentiment\results
+2026-01-28 18:34:07 - multi_modal_sentiment - INFO - ℹ️  未找到预计算特征缓存
+2026-01-28 18:34:07 - multi_modal_sentiment - INFO -    建议运行：python data_process/extract_features.py
+2026-01-28 18:34:07 - multi_modal_sentiment - INFO - 开始加载缓存数据（仅包含train.txt指定的guid）...
+2026-01-28 18:34:10 - multi_modal_sentiment - INFO - 缓存数据加载完成 | 训练样本数：3200 | 验证样本数：800
+2026-01-28 18:34:12 - multi_modal_sentiment - INFO - 模型初始化完成 | 融合策略：LateFusion | 图像编码器：resnet50
+2026-01-28 18:34:12 - multi_modal_sentiment - INFO - 预训练权重状态：🔓 已解冻（精度优先模式）
+2026-01-28 18:34:12 - multi_modal_sentiment - INFO - ⚠️  精度模式激活：将使用微调进行权重更新，训练时间会增加
+2026-01-28 18:34:12 - multi_modal_sentiment - INFO - 📚 精度模式激活：差分学习率微调
+2026-01-28 18:34:12 - multi_modal_sentiment - INFO -    - 编码器学习率：1e-05 (微调模式)
+2026-01-28 18:34:12 - multi_modal_sentiment - INFO -    - 融合层学习率：0.0002 (训练模式)
+2026-01-28 18:34:14 - multi_modal_sentiment - INFO - 
+===== 开始训练【late】融合策略模型 =====
+2026-01-28 18:34:14 - multi_modal_sentiment - INFO - 融合策略：LateFusion | 图像编码器：resnet50
+2026-01-28 18:34:14 - multi_modal_sentiment - INFO - 训练超参数 | 批次大小：32 | 学习率：0.0002 | 训练轮数：20
+2026-01-28 18:38:07 - multi_modal_sentiment - INFO - Epoch 1 训练完成 | 平均损失：0.9750 | 当前学习率：0.000010
+2026-01-28 18:39:08 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.5975 | F1值：0.4470 | 精确率：0.3570 | 召回率：0.5975
+2026-01-28 18:39:08 - multi_modal_sentiment - INFO - 最优模型已保存至：C:\Users\王志鸿\Desktop\project5 - 副本\multi_modal_sentiment\results\late_resnet50_best_model.pth（F1值：0.4470）
+2026-01-28 18:43:13 - multi_modal_sentiment - INFO - Epoch 2 训练完成 | 平均损失：0.9485 | 当前学习率：0.000010
+2026-01-28 18:44:11 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.5975 | F1值：0.4470 | 精确率：0.3570 | 召回率：0.5975
+2026-01-28 18:44:11 - multi_modal_sentiment - INFO - 早停计数器：1/10
+2026-01-28 18:48:04 - multi_modal_sentiment - INFO - Epoch 3 训练完成 | 平均损失：0.9298 | 当前学习率：0.000010
+2026-01-28 18:49:01 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6000 | F1值：0.4526 | 精确率：0.6554 | 召回率：0.6000
+2026-01-28 18:49:01 - multi_modal_sentiment - INFO - 最优模型已保存至：C:\Users\王志鸿\Desktop\project5 - 副本\multi_modal_sentiment\results\late_resnet50_best_model.pth（F1值：0.4526）
+2026-01-28 18:53:01 - multi_modal_sentiment - INFO - Epoch 4 训练完成 | 平均损失：0.9168 | 当前学习率：0.000010
+2026-01-28 18:54:04 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6000 | F1值：0.4526 | 精确率：0.6554 | 召回率：0.6000
+2026-01-28 18:54:04 - multi_modal_sentiment - INFO - 早停计数器：1/10
+2026-01-28 18:58:00 - multi_modal_sentiment - INFO - Epoch 5 训练完成 | 平均损失：0.9091 | 当前学习率：0.000010
+2026-01-28 18:58:58 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6012 | F1值：0.4554 | 精确率：0.6559 | 召回率：0.6012
+2026-01-28 18:58:58 - multi_modal_sentiment - INFO - 最优模型已保存至：C:\Users\王志鸿\Desktop\project5 - 副本\multi_modal_sentiment\results\late_resnet50_best_model.pth（F1值：0.4554）
+2026-01-28 19:02:51 - multi_modal_sentiment - INFO - Epoch 6 训练完成 | 平均损失：0.9052 | 当前学习率：0.000010
+2026-01-28 19:03:49 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6038 | F1值：0.4610 | 精确率：0.6568 | 召回率：0.6038
+2026-01-28 19:03:49 - multi_modal_sentiment - INFO - 最优模型已保存至：C:\Users\王志鸿\Desktop\project5 - 副本\multi_modal_sentiment\results\late_resnet50_best_model.pth（F1值：0.4610）
+2026-01-28 19:07:41 - multi_modal_sentiment - INFO - Epoch 7 训练完成 | 平均损失：0.9014 | 当前学习率：0.000010
+2026-01-28 19:08:39 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6062 | F1值：0.4664 | 精确率：0.6577 | 召回率：0.6062
+2026-01-28 19:08:39 - multi_modal_sentiment - INFO - 最优模型已保存至：C:\Users\王志鸿\Desktop\project5 - 副本\multi_modal_sentiment\results\late_resnet50_best_model.pth（F1值：0.4664）
+2026-01-28 19:12:31 - multi_modal_sentiment - INFO - Epoch 8 训练完成 | 平均损失：0.8969 | 当前学习率：0.000010
+2026-01-28 19:13:29 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6050 | F1值：0.4678 | 精确率：0.5980 | 召回率：0.6050
+2026-01-28 19:13:29 - multi_modal_sentiment - INFO - 最优模型已保存至：C:\Users\王志鸿\Desktop\project5 - 副本\multi_modal_sentiment\results\late_resnet50_best_model.pth（F1值：0.4678）
+2026-01-28 19:17:21 - multi_modal_sentiment - INFO - Epoch 9 训练完成 | 平均损失：0.8955 | 当前学习率：0.000010
+2026-01-28 19:18:18 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6050 | F1值：0.4637 | 精确率：0.6572 | 召回率：0.6050
+2026-01-28 19:18:18 - multi_modal_sentiment - INFO - 早停计数器：1/10
+2026-01-28 19:22:10 - multi_modal_sentiment - INFO - Epoch 10 训练完成 | 平均损失：0.8927 | 当前学习率：0.000010
+2026-01-28 19:23:08 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6050 | F1值：0.4637 | 精确率：0.6572 | 召回率：0.6050
+2026-01-28 19:23:08 - multi_modal_sentiment - INFO - 早停计数器：2/10
+2026-01-28 19:26:58 - multi_modal_sentiment - INFO - Epoch 11 训练完成 | 平均损失：0.8920 | 当前学习率：0.000010
+2026-01-28 19:27:56 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6075 | F1值：0.4711 | 精确率：0.6285 | 召回率：0.6075
+2026-01-28 19:27:56 - multi_modal_sentiment - INFO - 最优模型已保存至：C:\Users\王志鸿\Desktop\project5 - 副本\multi_modal_sentiment\results\late_resnet50_best_model.pth（F1值：0.4711）
+2026-01-28 19:31:51 - multi_modal_sentiment - INFO - Epoch 12 训练完成 | 平均损失：0.8905 | 当前学习率：0.000010
+2026-01-28 19:32:48 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6050 | F1值：0.4637 | 精确率：0.6572 | 召回率：0.6050
+2026-01-28 19:32:48 - multi_modal_sentiment - INFO - 早停计数器：1/10
+2026-01-28 19:36:40 - multi_modal_sentiment - INFO - Epoch 13 训练完成 | 平均损失：0.8872 | 当前学习率：0.000010
+2026-01-28 19:37:37 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6062 | F1值：0.4664 | 精确率：0.6577 | 召回率：0.6062
+2026-01-28 19:37:37 - multi_modal_sentiment - INFO - 早停计数器：2/10
+2026-01-28 19:41:37 - multi_modal_sentiment - INFO - Epoch 14 训练完成 | 平均损失：0.8876 | 当前学习率：0.000010
+2026-01-28 19:42:55 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6050 | F1值：0.4658 | 精确率：0.6202 | 召回率：0.6050
+2026-01-28 19:42:55 - multi_modal_sentiment - INFO - 早停计数器：3/10
+2026-01-28 19:47:14 - multi_modal_sentiment - INFO - Epoch 15 训练完成 | 平均损失：0.8860 | 当前学习率：0.000008
+2026-01-28 19:48:10 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6088 | F1值：0.4718 | 精确率：0.6586 | 召回率：0.6088
+2026-01-28 19:48:10 - multi_modal_sentiment - INFO - 最优模型已保存至：C:\Users\王志鸿\Desktop\project5 - 副本\multi_modal_sentiment\results\late_resnet50_best_model.pth（F1值：0.4718）
+2026-01-28 19:52:00 - multi_modal_sentiment - INFO - Epoch 16 训练完成 | 平均损失：0.8863 | 当前学习率：0.000008
+2026-01-28 19:53:01 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6125 | F1值：0.4817 | 精确率：0.6389 | 召回率：0.6125
+2026-01-28 19:53:02 - multi_modal_sentiment - INFO - 最优模型已保存至：C:\Users\王志鸿\Desktop\project5 - 副本\multi_modal_sentiment\results\late_resnet50_best_model.pth（F1值：0.4817）
+2026-01-28 19:56:57 - multi_modal_sentiment - INFO - Epoch 17 训练完成 | 平均损失：0.8849 | 当前学习率：0.000008
+2026-01-28 19:57:53 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6062 | F1值：0.4685 | 精确率：0.6248 | 召回率：0.6062
+2026-01-28 19:57:53 - multi_modal_sentiment - INFO - 早停计数器：1/10
+2026-01-28 20:01:40 - multi_modal_sentiment - INFO - Epoch 18 训练完成 | 平均损失：0.8835 | 当前学习率：0.000008
+2026-01-28 20:02:36 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6125 | F1值：0.4835 | 精确率：0.6231 | 召回率：0.6125
+2026-01-28 20:02:36 - multi_modal_sentiment - INFO - 最优模型已保存至：C:\Users\王志鸿\Desktop\project5 - 副本\multi_modal_sentiment\results\late_resnet50_best_model.pth（F1值：0.4835）
+2026-01-28 20:06:23 - multi_modal_sentiment - INFO - Epoch 19 训练完成 | 平均损失：0.8839 | 当前学习率：0.000008
+2026-01-28 20:07:20 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6100 | F1值：0.4745 | 精确率：0.6590 | 召回率：0.6100
+2026-01-28 20:07:20 - multi_modal_sentiment - INFO - 早停计数器：1/10
+2026-01-28 20:11:07 - multi_modal_sentiment - INFO - Epoch 20 训练完成 | 平均损失：0.8810 | 当前学习率：0.000008
+2026-01-28 20:12:04 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6162 | F1值：0.4894 | 精确率：0.6440 | 召回率：0.6162
+2026-01-28 20:12:04 - multi_modal_sentiment - INFO - 最优模型已保存至：C:\Users\王志鸿\Desktop\project5 - 副本\multi_modal_sentiment\results\late_resnet50_best_model.pth（F1值：0.4894）
+2026-01-28 20:12:04 - multi_modal_sentiment - INFO - 
+===== 【late】模型训练完成 =====
+2026-01-28 20:12:04 - multi_modal_sentiment - INFO - 最终最优验证指标 | 准确率：0.6162 | F1值：0.4894
+2026-01-28 20:12:04 - multi_modal_sentiment - INFO - ✅ late模型训练完成 | 验证集最优f1：0.4894
+2026-01-28 20:12:04 - multi_modal_sentiment - INFO - 📌 模型保存路径：C:\Users\王志鸿\Desktop\project5 - 副本\multi_modal_sentiment\results\late_resnet50_best_model.pth
+2026-01-28 20:12:04 - multi_modal_sentiment - INFO - 
+【2/2】开始late模型测试集推理...
+2026-01-28 20:12:04 - multi_modal_sentiment - INFO - 推理设备：privateuseone:0
+2026-01-28 20:12:05 - multi_modal_sentiment - INFO - ✅ 加载无标签测试集 | 样本数：511
+2026-01-28 20:12:08 - multi_modal_sentiment - INFO - ✅ 成功加载模型权重：C:\Users\王志鸿\Desktop\project5 - 副本\multi_modal_sentiment\results\late_resnet50_best_model.pth
+2026-01-28 20:12:08 - multi_modal_sentiment - INFO - 
+===== 开始提交模式批量预测 =====
+2026-01-28 20:12:46 - multi_modal_sentiment - INFO - ✅ 提交文件格式校验通过
+2026-01-28 20:12:46 - multi_modal_sentiment - INFO - 
+===== 提交文件生成完成 =====
+2026-01-28 20:12:46 - multi_modal_sentiment - INFO - 保存路径：C:\Users\王志鸿\Desktop\project5 - 副本\multi_modal_sentiment\results\submit_late.csv
+2026-01-28 20:12:46 - multi_modal_sentiment - INFO - 预测标签分布：
+positive    511
+Name: count, dtype: int64
+2026-01-28 20:12:46 - multi_modal_sentiment - INFO - ✅ late模型测试完成 | 生成提交文件
+2026-01-28 20:12:46 - multi_modal_sentiment - INFO - 
+========== 第3/3轮：clip融合策略 ==========
+2026-01-28 20:12:46 - multi_modal_sentiment - INFO - 
+【1/2】开始训练clip模型...
+2026-01-28 20:12:46 - multi_modal_sentiment - INFO - 训练设备：privateuseone:0
+2026-01-28 20:12:46 - multi_modal_sentiment - INFO - 模型保存目录：C:\Users\王志鸿\Desktop\project5 - 副本\multi_modal_sentiment\results
+2026-01-28 20:12:46 - multi_modal_sentiment - INFO - ℹ️  未找到预计算特征缓存
+2026-01-28 20:12:46 - multi_modal_sentiment - INFO -    建议运行：python data_process/extract_features.py
+2026-01-28 20:12:46 - multi_modal_sentiment - INFO - 开始加载缓存数据（仅包含train.txt指定的guid）...
+2026-01-28 20:12:49 - multi_modal_sentiment - INFO - 缓存数据加载完成 | 训练样本数：3200 | 验证样本数：800
+2026-01-28 20:12:52 - multi_modal_sentiment - INFO - 模型初始化完成 | 融合策略：CLIPFusion | 图像编码器：resnet50
+2026-01-28 20:12:52 - multi_modal_sentiment - INFO - 预训练权重状态：🔓 已解冻（精度优先模式）
+2026-01-28 20:12:52 - multi_modal_sentiment - INFO - ⚠️  精度模式激活：将使用微调进行权重更新，训练时间会增加
+2026-01-28 20:12:52 - multi_modal_sentiment - INFO - 📚 精度模式激活：差分学习率微调
+2026-01-28 20:12:52 - multi_modal_sentiment - INFO -    - 编码器学习率：1e-05 (微调模式)
+2026-01-28 20:12:52 - multi_modal_sentiment - INFO -    - 融合层学习率：0.0002 (训练模式)
+2026-01-28 20:12:52 - multi_modal_sentiment - INFO - 
+===== 开始训练【clip】融合策略模型 =====
+2026-01-28 20:12:52 - multi_modal_sentiment - INFO - 融合策略：CLIPFusion | 图像编码器：resnet50
+2026-01-28 20:12:52 - multi_modal_sentiment - INFO - 训练超参数 | 批次大小：32 | 学习率：0.0002 | 训练轮数：20
+2026-01-28 20:16:43 - multi_modal_sentiment - INFO - Epoch 1 训练完成 | 平均损失：0.9125 | 当前学习率：0.000010
+2026-01-28 20:17:39 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6475 | F1值：0.6089 | 精确率：0.6235 | 召回率：0.6475
+2026-01-28 20:17:40 - multi_modal_sentiment - INFO - 最优模型已保存至：C:\Users\王志鸿\Desktop\project5 - 副本\multi_modal_sentiment\results\clip_resnet50_best_model.pth（F1值：0.6089）
+2026-01-28 20:21:29 - multi_modal_sentiment - INFO - Epoch 2 训练完成 | 平均损失：0.8538 | 当前学习率：0.000010
+2026-01-28 20:22:25 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6637 | F1值：0.6233 | 精确率：0.6487 | 召回率：0.6637
+2026-01-28 20:22:25 - multi_modal_sentiment - INFO - 最优模型已保存至：C:\Users\王志鸿\Desktop\project5 - 副本\multi_modal_sentiment\results\clip_resnet50_best_model.pth（F1值：0.6233）
+2026-01-28 20:26:15 - multi_modal_sentiment - INFO - Epoch 3 训练完成 | 平均损失：0.8317 | 当前学习率：0.000010
+2026-01-28 20:27:11 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6450 | F1值：0.5962 | 精确率：0.6293 | 召回率：0.6450
+2026-01-28 20:27:11 - multi_modal_sentiment - INFO - 早停计数器：1/10
+2026-01-28 20:31:00 - multi_modal_sentiment - INFO - Epoch 4 训练完成 | 平均损失：0.8100 | 当前学习率：0.000010
+2026-01-28 20:31:57 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6475 | F1值：0.6035 | 精确率：0.6186 | 召回率：0.6475
+2026-01-28 20:31:57 - multi_modal_sentiment - INFO - 早停计数器：2/10
+2026-01-28 20:35:46 - multi_modal_sentiment - INFO - Epoch 5 训练完成 | 平均损失：0.7915 | 当前学习率：0.000010
+2026-01-28 20:36:42 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6338 | F1值：0.6045 | 精确率：0.6058 | 召回率：0.6338
+2026-01-28 20:36:42 - multi_modal_sentiment - INFO - 早停计数器：3/10
+2026-01-28 20:40:32 - multi_modal_sentiment - INFO - Epoch 6 训练完成 | 平均损失：0.7857 | 当前学习率：0.000010
+2026-01-28 20:41:28 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6475 | F1值：0.6106 | 精确率：0.6233 | 召回率：0.6475
+2026-01-28 20:41:28 - multi_modal_sentiment - INFO - 早停计数器：4/10
+2026-01-28 20:45:17 - multi_modal_sentiment - INFO - Epoch 7 训练完成 | 平均损失：0.7667 | 当前学习率：0.000010
+2026-01-28 20:46:13 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6388 | F1值：0.6102 | 精确率：0.6231 | 召回率：0.6388
+2026-01-28 20:46:13 - multi_modal_sentiment - INFO - 早停计数器：5/10
+2026-01-28 20:50:13 - multi_modal_sentiment - INFO - Epoch 8 训练完成 | 平均损失：0.7570 | 当前学习率：0.000010
+2026-01-28 20:51:14 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6125 | F1值：0.5957 | 精确率：0.5921 | 召回率：0.6125
+2026-01-28 20:51:14 - multi_modal_sentiment - INFO - 早停计数器：6/10
+2026-01-28 20:55:21 - multi_modal_sentiment - INFO - Epoch 9 训练完成 | 平均损失：0.7426 | 当前学习率：0.000010
+2026-01-28 20:56:17 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6475 | F1值：0.6339 | 精确率：0.6354 | 召回率：0.6475
+2026-01-28 20:56:17 - multi_modal_sentiment - INFO - 最优模型已保存至：C:\Users\王志鸿\Desktop\project5 - 副本\multi_modal_sentiment\results\clip_resnet50_best_model.pth（F1值：0.6339）
+2026-01-28 21:00:09 - multi_modal_sentiment - INFO - Epoch 10 训练完成 | 平均损失：0.7359 | 当前学习率：0.000010
+2026-01-28 21:01:05 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6312 | F1值：0.6108 | 精确率：0.6094 | 召回率：0.6312
+2026-01-28 21:01:05 - multi_modal_sentiment - INFO - 早停计数器：1/10
+2026-01-28 21:04:55 - multi_modal_sentiment - INFO - Epoch 11 训练完成 | 平均损失：0.7361 | 当前学习率：0.000010
+2026-01-28 21:05:51 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6600 | F1值：0.6233 | 精确率：0.6464 | 召回率：0.6600
+2026-01-28 21:05:51 - multi_modal_sentiment - INFO - 早停计数器：2/10
+2026-01-28 21:09:42 - multi_modal_sentiment - INFO - Epoch 12 训练完成 | 平均损失：0.7160 | 当前学习率：0.000010
+2026-01-28 21:10:38 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6488 | F1值：0.6323 | 精确率：0.6347 | 召回率：0.6488
+2026-01-28 21:10:38 - multi_modal_sentiment - INFO - 早停计数器：3/10
+2026-01-28 21:14:36 - multi_modal_sentiment - INFO - Epoch 13 训练完成 | 平均损失：0.7082 | 当前学习率：0.000010
+2026-01-28 21:15:34 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6062 | F1值：0.6027 | 精确率：0.6164 | 召回率：0.6062
+2026-01-28 21:15:34 - multi_modal_sentiment - INFO - 早停计数器：4/10
+2026-01-28 21:19:47 - multi_modal_sentiment - INFO - Epoch 14 训练完成 | 平均损失：0.6997 | 当前学习率：0.000010
+2026-01-28 21:20:52 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6475 | F1值：0.6063 | 精确率：0.6236 | 召回率：0.6475
+2026-01-28 21:20:52 - multi_modal_sentiment - INFO - 早停计数器：5/10
+2026-01-28 21:25:15 - multi_modal_sentiment - INFO - Epoch 15 训练完成 | 平均损失：0.6963 | 当前学习率：0.000008
+2026-01-28 21:26:21 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6312 | F1值：0.6182 | 精确率：0.6201 | 召回率：0.6312
+2026-01-28 21:26:21 - multi_modal_sentiment - INFO - 早停计数器：6/10
+2026-01-28 21:30:44 - multi_modal_sentiment - INFO - Epoch 16 训练完成 | 平均损失：0.6927 | 当前学习率：0.000008
+2026-01-28 21:31:49 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6238 | F1值：0.6072 | 精确率：0.6045 | 召回率：0.6238
+2026-01-28 21:31:49 - multi_modal_sentiment - INFO - 早停计数器：7/10
+2026-01-28 21:36:12 - multi_modal_sentiment - INFO - Epoch 17 训练完成 | 平均损失：0.6804 | 当前学习率：0.000008
+2026-01-28 21:37:17 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6575 | F1值：0.6279 | 精确率：0.6404 | 召回率：0.6575
+2026-01-28 21:37:17 - multi_modal_sentiment - INFO - 早停计数器：8/10
+2026-01-28 21:41:37 - multi_modal_sentiment - INFO - Epoch 18 训练完成 | 平均损失：0.6780 | 当前学习率：0.000008
+2026-01-28 21:42:41 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6488 | F1值：0.6107 | 精确率：0.6260 | 召回率：0.6488
+2026-01-28 21:42:41 - multi_modal_sentiment - INFO - 早停计数器：9/10
+2026-01-28 21:46:58 - multi_modal_sentiment - INFO - Epoch 19 训练完成 | 平均损失：0.6749 | 当前学习率：0.000008
+2026-01-28 21:48:02 - multi_modal_sentiment - INFO - 验证集评估 | 准确率：0.6288 | F1值：0.6100 | 精确率：0.6097 | 召回率：0.6288
+2026-01-28 21:48:02 - multi_modal_sentiment - INFO - 早停计数器：10/10
+2026-01-28 21:48:02 - multi_modal_sentiment - INFO - 早停触发！最优验证F1值：0.6339
+2026-01-28 21:48:02 - multi_modal_sentiment - INFO - 
+===== 【clip】模型训练完成 =====
+2026-01-28 21:48:02 - multi_modal_sentiment - INFO - 最终最优验证指标 | 准确率：0.6475 | F1值：0.6339
+2026-01-28 21:48:02 - multi_modal_sentiment - INFO - ✅ clip模型训练完成 | 验证集最优f1：0.6339
+2026-01-28 21:48:02 - multi_modal_sentiment - INFO - 📌 模型保存路径：C:\Users\王志鸿\Desktop\project5 - 副本\multi_modal_sentiment\results\clip_resnet50_best_model.pth
+2026-01-28 21:48:02 - multi_modal_sentiment - INFO - 
+【2/2】开始clip模型测试集推理...
+2026-01-28 21:48:02 - multi_modal_sentiment - INFO - 推理设备：privateuseone:0
+2026-01-28 21:48:03 - multi_modal_sentiment - INFO - ✅ 加载无标签测试集 | 样本数：511
+2026-01-28 21:48:05 - multi_modal_sentiment - INFO - ✅ 成功加载模型权重：C:\Users\王志鸿\Desktop\project5 - 副本\multi_modal_sentiment\results\clip_resnet50_best_model.pth
+2026-01-28 21:48:05 - multi_modal_sentiment - INFO - 
+===== 开始提交模式批量预测 =====
+2026-01-28 21:48:46 - multi_modal_sentiment - INFO - ✅ 提交文件格式校验通过
+2026-01-28 21:48:46 - multi_modal_sentiment - INFO - 
+===== 提交文件生成完成 =====
+2026-01-28 21:48:46 - multi_modal_sentiment - INFO - 保存路径：C:\Users\王志鸿\Desktop\project5 - 副本\multi_modal_sentiment\results\submit_clip.csv
+2026-01-28 21:48:46 - multi_modal_sentiment - INFO - 预测标签分布：
+positive    416
+negative     92
+neutral       3
+Name: count, dtype: int64
+2026-01-28 21:48:46 - multi_modal_sentiment - INFO - ✅ clip模型测试完成 | 生成提交文件
+2026-01-28 21:48:46 - multi_modal_sentiment - INFO - 📈 更新最优模型：clip（f1：0.6339）
+2026-01-28 21:48:46 - multi_modal_sentiment - INFO - 
+=====================================
+2026-01-28 21:48:46 - multi_modal_sentiment - INFO - 所有融合策略实验完成 | 结果汇总
+2026-01-28 21:48:46 - multi_modal_sentiment - INFO - =====================================
+2026-01-28 21:48:46 - multi_modal_sentiment - INFO - 
+【early】策略详情：
+2026-01-28 21:48:46 - multi_modal_sentiment - INFO -   🧪 验证集 | 准确率：0.6637 | F1值：0.6200
+2026-01-28 21:48:46 - multi_modal_sentiment - INFO -   � 模型路径：C:\Users\王志鸿\Desktop\project5 - 副本\multi_modal_sentiment\results\early_resnet50_best_model.pth
+2026-01-28 21:48:46 - multi_modal_sentiment - INFO - 
+【late】策略详情：
+2026-01-28 21:48:46 - multi_modal_sentiment - INFO -   🧪 验证集 | 准确率：0.6162 | F1值：0.4894
+2026-01-28 21:48:46 - multi_modal_sentiment - INFO -   � 模型路径：C:\Users\王志鸿\Desktop\project5 - 副本\multi_modal_sentiment\results\late_resnet50_best_model.pth
+2026-01-28 21:48:46 - multi_modal_sentiment - INFO - 
+【clip】策略详情：
+2026-01-28 21:48:46 - multi_modal_sentiment - INFO -   🧪 验证集 | 准确率：0.6475 | F1值：0.6339
+2026-01-28 21:48:46 - multi_modal_sentiment - INFO -   � 模型路径：C:\Users\王志鸿\Desktop\project5 - 副本\multi_modal_sentiment\results\clip_resnet50_best_model.pth
+2026-01-28 21:48:46 - multi_modal_sentiment - INFO - 
+=====================================
+2026-01-28 21:48:46 - multi_modal_sentiment - INFO - 最优模型选择结果（基于f1）
+2026-01-28 21:48:46 - multi_modal_sentiment - INFO - =====================================
+2026-01-28 21:48:46 - multi_modal_sentiment - INFO - 🏆 最优融合策略：clip
+2026-01-28 21:48:46 - multi_modal_sentiment - INFO - 📊 最优验证集指标 | 准确率：0.6475 | F1值：0.6339
+2026-01-28 21:48:46 - multi_modal_sentiment - INFO - 📁 最优模型路径：C:\Users\王志鸿\Desktop\project5 - 副本\multi_modal_sentiment\results\clip_resnet50_best_model.pth
+2026-01-28 21:48:46 - multi_modal_sentiment - INFO - 
+💡 请使用【clip】策略的模型进行最终实验！
+2026-01-28 21:48:46 - multi_modal_sentiment - INFO - 
+========== 合并所有策略的提交文件 ==========
+2026-01-28 21:48:46 - multi_modal_sentiment - INFO - ✅ 加载 early 提交文件：C:\Users\王志鸿\Desktop\project5 - 副本\multi_modal_sentiment\results\submit_early.csv
+2026-01-28 21:48:46 - multi_modal_sentiment - INFO - ✅ 加载 late 提交文件：C:\Users\王志鸿\Desktop\project5 - 副本\multi_modal_sentiment\results\submit_late.csv
+2026-01-28 21:48:46 - multi_modal_sentiment - INFO - ✅ 加载 clip 提交文件：C:\Users\王志鸿\Desktop\project5 - 副本\multi_modal_sentiment\results\submit_clip.csv
+2026-01-28 21:48:46 - multi_modal_sentiment - INFO - ✅ 最终提交文件已保存：C:\Users\王志鸿\Desktop\project5 - 副本\multi_modal_sentiment\results\submit.csv
+2026-01-28 21:48:46 - multi_modal_sentiment - INFO -    来源：clip 融合策略（F1值：0.6339）
+2026-01-28 21:48:46 - multi_modal_sentiment - INFO - 
+=====================================
+2026-01-28 21:48:46 - multi_modal_sentiment - INFO - 实验流程全部结束
+2026-01-28 21:48:46 - multi_modal_sentiment - INFO - =====================================
